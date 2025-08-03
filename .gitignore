@@ -1,0 +1,15 @@
+# Python virtual environment
+venv/
+venv311/
+
+# System files
+__pycache__/
+*.pyc
+.DS_Store
+
+# Downloaded data files
+*.xlsx
+*.csv
+
+# Credentials or environment settings
+.env
